@@ -112,7 +112,7 @@ class RandomForest:
             min_samples_leaf=3,
             max_features=0.5,
             max_samples=0.5,    # each tree sees half the rows-- should hypothetically be faster
-                                # IDK ask google
+                                
             n_jobs=-1,
             random_state=0,
         )
